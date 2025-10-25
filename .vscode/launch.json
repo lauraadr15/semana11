@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "view.Main",
+            "projectName": "AppEstudiantesArchivo_eb2a2e25"
+        },
+        {
+            "type": "java",
+            "name": "Run AppEstudiantesArchivo",
+            "request": "launch",
+            "mainClass": "view.Main",
+            "projectName": "AppEstudiantesArchivo"
+        }
+    ]
+}

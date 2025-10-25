@@ -1,0 +1,29 @@
+{id:1002, nombre:Juan Torres, edad:21, programa:Ingeniería Electrónica}
+{id:1003, nombre:Camila Gómez, edad:22, programa:Ingeniería Industrial}
+{id:1004, nombre:Andrés Pérez, edad:19, programa:Ingeniería Civil}
+{id:1005, nombre:María López, edad:20, programa:Ingeniería Ambiental}
+{id:1006, nombre:Felipe Castillo, edad:23, programa:Ingeniería de Software}
+{id:1007, nombre:Valentina Muñoz, edad:21, programa:Ingeniería Mecánica}
+{id:1008, nombre:Esteban Rojas, edad:22, programa:Ingeniería de Telecomunicaciones}
+{id:1009, nombre:Sofía Herrera, edad:20, programa:Ingeniería Biomédica}
+{id:1011, nombre:Lucía Vargas, edad:22, programa:Ingeniería Química}
+{id:1012, nombre:Carlos Nieto, edad:23, programa:Ingeniería Electrónica}
+{id:1013, nombre:Gabriela Ruiz, edad:21, programa:Ingeniería de Alimentos}
+{id:1014, nombre:Samuel Martínez, edad:20, programa:Ingeniería Civil}
+{id:1015, nombre:Juliana Rivera, edad:22, programa:Ingeniería Ambiental}
+{id:1016, nombre:David Gutiérrez, edad:19, programa:Ingeniería Industrial}
+{id:1017, nombre:Natalia Cortés, edad:21, programa:Ingeniería de Software}
+{id:1018, nombre:Tomás Suárez, edad:22, programa:Ingeniería de Sistemas}
+{id:1019, nombre:Luisa Fernández, edad:20, programa:Ingeniería Electrónica}
+{id:1020, nombre:Mateo Hernández, edad:23, programa:Ingeniería Mecatrónica}
+{id:1021, nombre:Isabella Ramírez, edad:21, programa:Ingeniería de Petróleos}
+{id:1022, nombre:Juan Esteban, edad:20, programa:Ingeniería de Sistemas}
+{id:1023, nombre:Paula González, edad:22, programa:Ingeniería Industrial}
+{id:1024, nombre:Andrés Camacho, edad:19, programa:Ingeniería Civil}
+{id:1025, nombre:Mariana Castro, edad:21, programa:Ingeniería Ambiental}
+{id:1026, nombre:Camilo Navarro, edad:23, programa:Ingeniería Electrónica}
+{id:1027, nombre:Daniela León, edad:22, programa:Ingeniería de Software}
+{id:1028, nombre:Juanita Peña, edad:19, programa:Ingeniería de Sistemas}
+{id:1029, nombre:Alejandro López, edad:20, programa:Ingeniería Química}
+{id:1030, nombre:Santiago Rodríguez, edad:23, programa:Ingeniería Mecánica}
+{id:1010, nombre:Daniel Pardo, edad:19, programa:Ingeniería de Sistemas}
