@@ -25,5 +25,5 @@
 {id:1027, nombre:Daniela León, edad:22, programa:Ingeniería de Software}
 {id:1028, nombre:Juanita Peña, edad:19, programa:Ingeniería de Sistemas}
 {id:1029, nombre:Alejandro López, edad:20, programa:Ingeniería Química}
-{id:1030, nombre:Santiago Rodríguez, edad:23, programa:Ingeniería Mecánica}
-{id:1010, nombre:Daniel Pardo, edad:19, programa:Ingeniería de Sistemas}
+{id:1030, nombre:Santiago Rodríguez, edad:2, programa:Ingeniería Mecánica}
+{id:Juan, nombre:2020, edad:15, programa:lechee}
